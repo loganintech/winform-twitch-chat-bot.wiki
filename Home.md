@@ -6,7 +6,7 @@
 * [Commands Tutorial](https://github.com/JewsOfHazard/JewBot9K/wiki/Commands)
 
 #### New Versions:
-![http://i.imgur.com/fosdTz9.gif](http://i.imgur.com/fosdTz9.gif)
+![http://i.imgur.com/DziGQ4x.gif)
 
 --------------------
 #### Special Thanks
