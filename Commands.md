@@ -1,1 +1,1 @@
-![Connecting or Disconnecting to IRC](http://i.imgur.com/TKAgt9y.gifv)
+![Connecting or Disconnecting to IRC](http://i.imgur.com/TKAgt9y.gif)
