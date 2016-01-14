@@ -1,5 +1,5 @@
 #### Twitch Authorization:
-![Authorizing for twitch use](http://i.imgur.com/rNLCg9R.gif)
+![Authorizing for twitch use](http://i.imgur.com/eWXE9y5.gif)
 
 #### Viewing User Info (Double Click):
 ![User Info Tab](http://i.imgur.com/VghTphb.gif)
