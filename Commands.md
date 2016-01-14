@@ -1,5 +1,8 @@
 #### Twitch Authorization:
-![Authorizing for twitch use.](http://i.imgur.com/rNLCg9R.gif)
+![Authorizing for twitch use](http://i.imgur.com/rNLCg9R.gif)
+
+#### Viewing User Info (Double Click):
+![User Info Tab](http://i.imgur.com/VghTphb.gif)
 
 #### Connecting to the Chat Server:
 ![Connecting or Disconnecting to IRC](http://i.imgur.com/TKAgt9y.gif)
